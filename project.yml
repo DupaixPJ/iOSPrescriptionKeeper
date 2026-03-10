@@ -1,0 +1,39 @@
+name: iOSPrescriptionKeeper
+options:
+  bundleIdPrefix: com.prescriptionkeeper
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "16"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+
+targets:
+  iOSPrescriptionKeeper:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: Sources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.prescriptionkeeper
+        INFOPLIST_FILE: Sources/App/Info.plist
+        SWIFT_EMIT_LOC_STRINGS: YES
+        DEVELOPMENT_TEAM: ""
+    info:
+      path: Sources/App/Info.plist
+      properties:
+        CFBundleDisplayName: PrescriptionKeeper
+        CFBundleName: PrescriptionKeeper
+        UILaunchScreen:
+          UIColorName: ""
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true

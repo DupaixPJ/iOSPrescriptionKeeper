@@ -1,0 +1,483 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		05ABEE25ECB696FAFCE978C3 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4FF87FE78F8EF648FC898D3B /* PersistenceController.swift */; };
+		0CD958FA6D2B254A1AFE494E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DC7339804AC4AAF2C5C5CFC /* Theme.swift */; };
+		0F8A9EE96507C42BF5C323FA /* PrescriptionEditViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BD639566C63D703D5E3CD4A /* PrescriptionEditViewModel.swift */; };
+		2A15C51300C7A2945ED37129 /* PersonEditViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09CFA98EA4BFFF23E7F95D84 /* PersonEditViewModel.swift */; };
+		342B27BA269E457E9178975D /* AppNavigator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 672009538EB103FB7283C660 /* AppNavigator.swift */; };
+		3C0390B3919732CEFED21BBB /* RxNormDTOs.swift in Sources */ = {isa = PBXBuildFile; fileRef = F343C74822A542935A08AB2C /* RxNormDTOs.swift */; };
+		4FF0FC55FD206C47C3DCD1C5 /* AppointmentRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C9713669523944127F859D4 /* AppointmentRepository.swift */; };
+		5161F58FBCEE45B2FBA822CB /* PrescriptionListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90000E2FE0DC2E9BDF76312E /* PrescriptionListView.swift */; };
+		51CF232D2119D91603C192E7 /* PersonRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A83F0CB9AB9F7D0D3330E4 /* PersonRepository.swift */; };
+		5E495BA6C61DA02CFDCD6FB9 /* CommonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E43F2CADB0B811B15BE9F0D /* CommonViews.swift */; };
+		73AC9DEF8396DEDDA838CE59 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 577FA66A61E152D1F407F9FB /* Models.swift */; };
+		75FD3855E7D7AA84615D303C /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC6A13E51551A6F9AAF81CCA /* AppContainer.swift */; };
+		8915A0719274DE5150F71EF6 /* PersonDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1AEBFC434BDDD8E1F8C28E2 /* PersonDetailView.swift */; };
+		A616A5078D30F919F4047EC4 /* PersonListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B3C52190F992BB0425758E4 /* PersonListView.swift */; };
+		B3AEF909540DBCD9A2FF79AD /* PersonListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46EA4DB6522513EA4620576D /* PersonListViewModel.swift */; };
+		BB281CB06BADA9C4671EBE9B /* AppointmentListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE34D1A8142C74538D12098F /* AppointmentListView.swift */; };
+		C15481487334BB3E888034C6 /* PrescriptionEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C94F87C347FDD5C1A1FBC74 /* PrescriptionEditView.swift */; };
+		CE86F8F299B8FC8915F89839 /* PersonEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABD09F6EF1822A8E2F589F8F /* PersonEditView.swift */; };
+		CECBD9762FDD1D7FBABF49CF /* AppointmentEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4E23AD1420B417537D0A452 /* AppointmentEditView.swift */; };
+		E54C1548455A86FCBF34579B /* PrescriptionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DD2F663512EBD2152AF9DE2 /* PrescriptionRepository.swift */; };
+		E8A855A8E3472E2FD3A972C0 /* iOSPrescriptionKeeperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34E7B8E097567679D0DCE25 /* iOSPrescriptionKeeperApp.swift */; };
+		E8A895F8D75AF3571DDBCAE8 /* RxNormClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 565F2B2FFBD84D2B477AB09B /* RxNormClient.swift */; };
+		EAF354B4233989F017DFE4C5 /* SwiftDataModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79E300DC99D8FBC7A3DC1131 /* SwiftDataModels.swift */; };
+		EBC47FE9CCD418C4FE39B7AA /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA6128DD8F76EFE76B977A2C /* ContentView.swift */; };
+		F28C9C94110D6786F216189E /* InteractionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42E143F7A8211C2B055A8437 /* InteractionView.swift */; };
+		F821CB8F416C432445372321 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 274E8435B6D96DCDFDF562BA /* AppRoute.swift */; };
+		FE3F0CF70C2475CDC1CD784D /* DrugInteractionRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBBF216CA422C7DFEE6F7B9B /* DrugInteractionRepository.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		09CFA98EA4BFFF23E7F95D84 /* PersonEditViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonEditViewModel.swift; sourceTree = "<group>"; };
+		0C9713669523944127F859D4 /* AppointmentRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentRepository.swift; sourceTree = "<group>"; };
+		1DC7339804AC4AAF2C5C5CFC /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		274E8435B6D96DCDFDF562BA /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		3BD639566C63D703D5E3CD4A /* PrescriptionEditViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionEditViewModel.swift; sourceTree = "<group>"; };
+		42E143F7A8211C2B055A8437 /* InteractionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InteractionView.swift; sourceTree = "<group>"; };
+		46EA4DB6522513EA4620576D /* PersonListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonListViewModel.swift; sourceTree = "<group>"; };
+		4FF87FE78F8EF648FC898D3B /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+		565F2B2FFBD84D2B477AB09B /* RxNormClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RxNormClient.swift; sourceTree = "<group>"; };
+		577FA66A61E152D1F407F9FB /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		672009538EB103FB7283C660 /* AppNavigator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNavigator.swift; sourceTree = "<group>"; };
+		6943520ADB00F56AD76D559F /* iOSPrescriptionKeeper.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = iOSPrescriptionKeeper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6E43F2CADB0B811B15BE9F0D /* CommonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CommonViews.swift; sourceTree = "<group>"; };
+		79385D98BE65F71F338A7A0B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		79E300DC99D8FBC7A3DC1131 /* SwiftDataModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftDataModels.swift; sourceTree = "<group>"; };
+		7B3C52190F992BB0425758E4 /* PersonListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonListView.swift; sourceTree = "<group>"; };
+		7C94F87C347FDD5C1A1FBC74 /* PrescriptionEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionEditView.swift; sourceTree = "<group>"; };
+		7DD2F663512EBD2152AF9DE2 /* PrescriptionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionRepository.swift; sourceTree = "<group>"; };
+		90000E2FE0DC2E9BDF76312E /* PrescriptionListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrescriptionListView.swift; sourceTree = "<group>"; };
+		90A83F0CB9AB9F7D0D3330E4 /* PersonRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonRepository.swift; sourceTree = "<group>"; };
+		ABD09F6EF1822A8E2F589F8F /* PersonEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonEditView.swift; sourceTree = "<group>"; };
+		AE34D1A8142C74538D12098F /* AppointmentListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentListView.swift; sourceTree = "<group>"; };
+		B34E7B8E097567679D0DCE25 /* iOSPrescriptionKeeperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSPrescriptionKeeperApp.swift; sourceTree = "<group>"; };
+		B4E23AD1420B417537D0A452 /* AppointmentEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppointmentEditView.swift; sourceTree = "<group>"; };
+		C1AEBFC434BDDD8E1F8C28E2 /* PersonDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonDetailView.swift; sourceTree = "<group>"; };
+		CC6A13E51551A6F9AAF81CCA /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppContainer.swift; sourceTree = "<group>"; };
+		EA6128DD8F76EFE76B977A2C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		EBBF216CA422C7DFEE6F7B9B /* DrugInteractionRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrugInteractionRepository.swift; sourceTree = "<group>"; };
+		F343C74822A542935A08AB2C /* RxNormDTOs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RxNormDTOs.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		014A3C39F98554BBF06DFE60 /* UICommon */ = {
+			isa = PBXGroup;
+			children = (
+				6E43F2CADB0B811B15BE9F0D /* CommonViews.swift */,
+				1DC7339804AC4AAF2C5C5CFC /* Theme.swift */,
+			);
+			path = UICommon;
+			sourceTree = "<group>";
+		};
+		447E696C8979781201E4C765 /* UIAppointments */ = {
+			isa = PBXGroup;
+			children = (
+				B4E23AD1420B417537D0A452 /* AppointmentEditView.swift */,
+				AE34D1A8142C74538D12098F /* AppointmentListView.swift */,
+			);
+			path = UIAppointments;
+			sourceTree = "<group>";
+		};
+		481A438FA9C5E96934974709 /* UIPrescriptions */ = {
+			isa = PBXGroup;
+			children = (
+				7C94F87C347FDD5C1A1FBC74 /* PrescriptionEditView.swift */,
+				3BD639566C63D703D5E3CD4A /* PrescriptionEditViewModel.swift */,
+				90000E2FE0DC2E9BDF76312E /* PrescriptionListView.swift */,
+			);
+			path = UIPrescriptions;
+			sourceTree = "<group>";
+		};
+		4E752FF1F2B26415C06C7184 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				634793A05AB5F5D89388D1AD /* App */,
+				53DE1D69F5958202872B51CC /* Data */,
+				5D9B19222D93F8D4FE8116FE /* Domain */,
+				B26C67F8049FEC945F087F6D /* Navigation */,
+				B326B5EAD61628451691A8F3 /* Networking */,
+				54B2913EFD34F67A71D6267B /* Repository */,
+				447E696C8979781201E4C765 /* UIAppointments */,
+				014A3C39F98554BBF06DFE60 /* UICommon */,
+				89154EC04932E0AD507E48B1 /* UIInteractions */,
+				4F3E51968D161A924BBBEC0D /* UIPersons */,
+				481A438FA9C5E96934974709 /* UIPrescriptions */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		4F3E51968D161A924BBBEC0D /* UIPersons */ = {
+			isa = PBXGroup;
+			children = (
+				C1AEBFC434BDDD8E1F8C28E2 /* PersonDetailView.swift */,
+				ABD09F6EF1822A8E2F589F8F /* PersonEditView.swift */,
+				09CFA98EA4BFFF23E7F95D84 /* PersonEditViewModel.swift */,
+				7B3C52190F992BB0425758E4 /* PersonListView.swift */,
+				46EA4DB6522513EA4620576D /* PersonListViewModel.swift */,
+			);
+			path = UIPersons;
+			sourceTree = "<group>";
+		};
+		53DE1D69F5958202872B51CC /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				4FF87FE78F8EF648FC898D3B /* PersistenceController.swift */,
+				79E300DC99D8FBC7A3DC1131 /* SwiftDataModels.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		54B2913EFD34F67A71D6267B /* Repository */ = {
+			isa = PBXGroup;
+			children = (
+				0C9713669523944127F859D4 /* AppointmentRepository.swift */,
+				EBBF216CA422C7DFEE6F7B9B /* DrugInteractionRepository.swift */,
+				90A83F0CB9AB9F7D0D3330E4 /* PersonRepository.swift */,
+				7DD2F663512EBD2152AF9DE2 /* PrescriptionRepository.swift */,
+			);
+			path = Repository;
+			sourceTree = "<group>";
+		};
+		5D9B19222D93F8D4FE8116FE /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				577FA66A61E152D1F407F9FB /* Models.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		634793A05AB5F5D89388D1AD /* App */ = {
+			isa = PBXGroup;
+			children = (
+				CC6A13E51551A6F9AAF81CCA /* AppContainer.swift */,
+				EA6128DD8F76EFE76B977A2C /* ContentView.swift */,
+				79385D98BE65F71F338A7A0B /* Info.plist */,
+				B34E7B8E097567679D0DCE25 /* iOSPrescriptionKeeperApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7407C1C696142202B6DF6632 = {
+			isa = PBXGroup;
+			children = (
+				4E752FF1F2B26415C06C7184 /* Sources */,
+				D2B0C1BACAECA7F05D9EA37B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		89154EC04932E0AD507E48B1 /* UIInteractions */ = {
+			isa = PBXGroup;
+			children = (
+				42E143F7A8211C2B055A8437 /* InteractionView.swift */,
+			);
+			path = UIInteractions;
+			sourceTree = "<group>";
+		};
+		B26C67F8049FEC945F087F6D /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				672009538EB103FB7283C660 /* AppNavigator.swift */,
+				274E8435B6D96DCDFDF562BA /* AppRoute.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		B326B5EAD61628451691A8F3 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				565F2B2FFBD84D2B477AB09B /* RxNormClient.swift */,
+				F343C74822A542935A08AB2C /* RxNormDTOs.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+		D2B0C1BACAECA7F05D9EA37B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6943520ADB00F56AD76D559F /* iOSPrescriptionKeeper.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F58DEFB6FA80E31476B5084B /* iOSPrescriptionKeeper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38D38FA281618B3F95688D70 /* Build configuration list for PBXNativeTarget "iOSPrescriptionKeeper" */;
+			buildPhases = (
+				D86D903CB4A7C6F83FE3195B /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = iOSPrescriptionKeeper;
+			packageProductDependencies = (
+			);
+			productName = iOSPrescriptionKeeper;
+			productReference = 6943520ADB00F56AD76D559F /* iOSPrescriptionKeeper.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3DB1AFF37F5C937E9C3B5EB2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F58DEFB6FA80E31476B5084B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 337B54BD5DA1EAD0B3B13033 /* Build configuration list for PBXProject "iOSPrescriptionKeeper" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7407C1C696142202B6DF6632;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D2B0C1BACAECA7F05D9EA37B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F58DEFB6FA80E31476B5084B /* iOSPrescriptionKeeper */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D86D903CB4A7C6F83FE3195B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75FD3855E7D7AA84615D303C /* AppContainer.swift in Sources */,
+				342B27BA269E457E9178975D /* AppNavigator.swift in Sources */,
+				F821CB8F416C432445372321 /* AppRoute.swift in Sources */,
+				CECBD9762FDD1D7FBABF49CF /* AppointmentEditView.swift in Sources */,
+				BB281CB06BADA9C4671EBE9B /* AppointmentListView.swift in Sources */,
+				4FF0FC55FD206C47C3DCD1C5 /* AppointmentRepository.swift in Sources */,
+				5E495BA6C61DA02CFDCD6FB9 /* CommonViews.swift in Sources */,
+				EBC47FE9CCD418C4FE39B7AA /* ContentView.swift in Sources */,
+				FE3F0CF70C2475CDC1CD784D /* DrugInteractionRepository.swift in Sources */,
+				F28C9C94110D6786F216189E /* InteractionView.swift in Sources */,
+				73AC9DEF8396DEDDA838CE59 /* Models.swift in Sources */,
+				05ABEE25ECB696FAFCE978C3 /* PersistenceController.swift in Sources */,
+				8915A0719274DE5150F71EF6 /* PersonDetailView.swift in Sources */,
+				CE86F8F299B8FC8915F89839 /* PersonEditView.swift in Sources */,
+				2A15C51300C7A2945ED37129 /* PersonEditViewModel.swift in Sources */,
+				A616A5078D30F919F4047EC4 /* PersonListView.swift in Sources */,
+				B3AEF909540DBCD9A2FF79AD /* PersonListViewModel.swift in Sources */,
+				51CF232D2119D91603C192E7 /* PersonRepository.swift in Sources */,
+				C15481487334BB3E888034C6 /* PrescriptionEditView.swift in Sources */,
+				0F8A9EE96507C42BF5C323FA /* PrescriptionEditViewModel.swift in Sources */,
+				5161F58FBCEE45B2FBA822CB /* PrescriptionListView.swift in Sources */,
+				E54C1548455A86FCBF34579B /* PrescriptionRepository.swift in Sources */,
+				E8A895F8D75AF3571DDBCAE8 /* RxNormClient.swift in Sources */,
+				3C0390B3919732CEFED21BBB /* RxNormDTOs.swift in Sources */,
+				EAF354B4233989F017DFE4C5 /* SwiftDataModels.swift in Sources */,
+				0CD958FA6D2B254A1AFE494E /* Theme.swift in Sources */,
+				E8A855A8E3472E2FD3A972C0 /* iOSPrescriptionKeeperApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0DC05B0BC5A1C014C416B6A8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prescriptionkeeper;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		187C4A24203FF863A44B3EBE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		7814F520D64475D49FFAB958 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		8CA1F456FEFE42777C0A31A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/App/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.prescriptionkeeper;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		337B54BD5DA1EAD0B3B13033 /* Build configuration list for PBXProject "iOSPrescriptionKeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				187C4A24203FF863A44B3EBE /* Debug */,
+				7814F520D64475D49FFAB958 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		38D38FA281618B3F95688D70 /* Build configuration list for PBXNativeTarget "iOSPrescriptionKeeper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8CA1F456FEFE42777C0A31A5 /* Debug */,
+				0DC05B0BC5A1C014C416B6A8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3DB1AFF37F5C937E9C3B5EB2 /* Project object */;
+}
